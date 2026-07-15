@@ -4,8 +4,13 @@ A full-stack recipe-sharing platform for authentic Bengali food, built with the 
 
 Users can share recipes with photos, structured ingredients and step-by-step instructions, rate and review each other's dishes, and build a list of favorites — with live search and filtering, role-based authorization, and a personal dashboard.
 
-<!-- TODO: add a screenshot or GIF here -->
-<!-- ![Screenshot](docs/screenshot.png) -->
+## 📸 Screenshots
+
+| Home | Browse & Live Search | Recipe Details |
+|---|---|---|
+| ![Home](docs/screenshots/home.png) | ![Browse](docs/screenshots/browse.png) | ![Recipe](docs/screenshots/recipe.png) |
+
+![Dashboard](docs/screenshots/dashboard.png)
 
 ## ✨ Features
 
