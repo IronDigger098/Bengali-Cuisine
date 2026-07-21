@@ -1,0 +1,22 @@
+id
+name
+spices
+description
+image
+video_url
+user_id
+category
+created_at
+updated_at
+{
+    "id": 1,
+    "name": "Daab Chingri",
+    "spices": "In this recipe, prepare deshelled and deveined shrimps alongside a large tender coconut (daab). For flavor, incorporate a small onion, two cloves of garlic, and half a teaspoon of green chilli paste. Enhance the dish with two tablespoons of mustard paste, a quarter teaspoon of panch phoron, and three tablespoons of mustard oil. Season with salt and turmeric powder to taste. Seal the coconut using wheat dough or aluminum foil to preserve the flavors while cooking.",
+    "description": "Dab Chingri, a traditional Bengali dish, involves a unique cooking method where shrimp (chingri) is cooked inside a tender coconut (dab), imparting a delicate and flavorful essence to the dish. To prepare Dab Chingri, first, the tender coconut is opened carefully, and its water is reserved. Then, a mixture of deshelled and deveined shrimp, along with spices such as turmeric powder, mustard paste, green chili paste, and salt, is stuffed inside the coconut cavity. The coconut is sealed using a wheat dough or aluminum foil to trap the flavors inside. Next, the stuffed coconut is placed on a pan or grill and cooked slowly over low heat until the shrimp is tender and infused with the coconut's aroma. The reserved coconut water may be added during cooking to maintain moisture and enhance the flavor. Once cooked, Dab Chingri is served hot, with the tender coconut flesh and shrimp mixture creating a delectable fusion of flavors that delights the palate. Adjustments to the cooking time and seasoning can be made according to personal taste preferences, ensuring a delightful dining experience with this unique Bengali delicacy.",
+    "image": "1714052755.jpeg",
+    "video_url": null,
+    "user_id": 1,
+    "category": "non-veg",
+    "created_at": "2024-04-25 13:45:55",
+    "updated_at": "2024-04-25 13:45:55"
+}

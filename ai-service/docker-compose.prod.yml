@@ -1,0 +1,43 @@
+# Production compose: ai-service behind Caddy (automatic HTTPS).
+# Usage on the VPS:
+#   docker compose -f docker-compose.prod.yml up -d --build
+#
+# Prerequisites:
+#   - A DNS record: ai.your-domain.com -> this server's IP
+#   - .env with ENVIRONMENT=production and a NEW INTERNAL_API_TOKEN
+#   - Caddyfile edited with your real domain
+
+services:
+  ai-service:
+    build: .
+    container_name: bengali-cuisine-ai
+    env_file: .env
+    environment:
+      - ENVIRONMENT=production
+    # No public port: only Caddy can reach it on the internal network.
+    expose:
+      - "8000"
+    volumes:
+      - chroma-data:/data/chroma
+      - hf-cache:/data/hf
+    restart: always
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: bengali-cuisine-caddy
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: always
+    depends_on:
+      - ai-service
+
+volumes:
+  chroma-data:
+  hf-cache:
+  caddy-data:
+  caddy-config:

@@ -1,0 +1,6 @@
+# Replace with your real subdomain before deploying.
+# Caddy obtains and renews the HTTPS certificate automatically.
+
+ai.your-domain.com {
+    reverse_proxy ai-service:8000
+}

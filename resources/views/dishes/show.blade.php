@@ -18,7 +18,9 @@
                                 'bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300' => $dish->category === 'non-veg',
                                 'bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-300' => $dish->category === 'dessert',
                             ])>{{ ucfirst($dish->category) }}</span>
-                            <span class="badge bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300">{{ ucfirst($dish->difficulty) }}</span>
+                            @if ($dish->difficulty)
+                                <span class="badge bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300">{{ ucfirst($dish->difficulty) }}</span>
+                            @endif
                             @if ($dish->total_time)
                                 <span class="badge bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300">&#9202; {{ $dish->total_time }} min</span>
                             @endif
@@ -79,27 +81,31 @@
 
                 {{-- Ingredients / Spices / Steps --}}
                 <div class="mt-8 grid gap-8 sm:grid-cols-2">
-                    <div>
-                        <h2 class="mb-3 text-lg font-semibold">Ingredients</h2>
-                        <ul class="space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
-                            @foreach (preg_split('/\r\n|\r|\n/', trim($dish->ingredients)) as $line)
-                                @if (trim($line) !== '')
-                                    <li class="flex gap-2"><span class="text-brand-500">&#8226;</span> {{ trim($line) }}</li>
-                                @endif
-                            @endforeach
-                        </ul>
-                    </div>
+                    @if (trim($dish->ingredients ?? '') !== '')
+                        <div>
+                            <h2 class="mb-3 text-lg font-semibold">Ingredients</h2>
+                            <ul class="space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
+                                @foreach (preg_split('/\r\n|\r|\n/', trim($dish->ingredients)) as $line)
+                                    @if (trim($line) !== '')
+                                        <li class="flex gap-2"><span class="text-brand-500">&#8226;</span> {{ trim($line) }}</li>
+                                    @endif
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
 
-                    <div>
-                        <h2 class="mb-3 text-lg font-semibold">Spices</h2>
-                        <ul class="space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
-                            @foreach (preg_split('/\r\n|\r|\n/', trim($dish->spices)) as $line)
-                                @if (trim($line) !== '')
-                                    <li class="flex gap-2"><span class="text-brand-500">&#8226;</span> {{ trim($line) }}</li>
-                                @endif
-                            @endforeach
-                        </ul>
-                    </div>
+                    @if (trim($dish->spices ?? '') !== '')
+                        <div>
+                            <h2 class="mb-3 text-lg font-semibold">Spices</h2>
+                            <ul class="space-y-1.5 text-sm text-gray-700 dark:text-gray-300">
+                                @foreach (preg_split('/\r\n|\r|\n/', trim($dish->spices)) as $line)
+                                    @if (trim($line) !== '')
+                                        <li class="flex gap-2"><span class="text-brand-500">&#8226;</span> {{ trim($line) }}</li>
+                                    @endif
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
                 </div>
 
                 @if ($dish->video_embed_url)
@@ -114,19 +120,21 @@
                     </div>
                 @endif
 
-                <div class="mt-8">
-                    <h2 class="mb-3 text-lg font-semibold">Cooking Steps</h2>
-                    <ol class="space-y-3 text-sm text-gray-700 dark:text-gray-300">
-                        @foreach (preg_split('/\r\n|\r|\n/', trim($dish->steps)) as $step)
-                            @if (trim($step) !== '')
-                                <li class="flex gap-3">
-                                    <span class="flex h-6 w-6 flex-none items-center justify-center rounded-full bg-brand-100 text-xs font-bold text-brand-700 dark:bg-brand-900/40 dark:text-brand-300">{{ $loop->iteration }}</span>
-                                    <span class="pt-0.5">{{ trim($step) }}</span>
-                                </li>
-                            @endif
-                        @endforeach
-                    </ol>
-                </div>
+                @if (trim($dish->steps ?? '') !== '')
+                    <div class="mt-8">
+                        <h2 class="mb-3 text-lg font-semibold">Cooking Steps</h2>
+                        <ol class="space-y-3 text-sm text-gray-700 dark:text-gray-300">
+                            @foreach (preg_split('/\r\n|\r|\n/', trim($dish->steps)) as $step)
+                                @if (trim($step) !== '')
+                                    <li class="flex gap-3">
+                                        <span class="flex h-6 w-6 flex-none items-center justify-center rounded-full bg-brand-100 text-xs font-bold text-brand-700 dark:bg-brand-900/40 dark:text-brand-300">{{ $loop->iteration }}</span>
+                                        <span class="pt-0.5">{{ trim($step) }}</span>
+                                    </li>
+                                @endif
+                            @endforeach
+                        </ol>
+                    </div>
+                @endif
             </div>
         </div>
 
@@ -202,4 +210,9 @@
             @endif
         </section>
     </div>
+
+    {{-- AI Cooking Assistant (logged-in users only) --}}
+    @auth
+        <livewire:cooking-assistant :dish="$dish" />
+    @endauth
 @endsection

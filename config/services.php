@@ -31,4 +31,10 @@ return [
         ],
     ],
 
+    'ai' => [
+        'url' => env('AI_SERVICE_URL', 'http://localhost:8001'),
+        'token' => env('AI_SERVICE_TOKEN', ''),
+        'timeout' => env('AI_SERVICE_TIMEOUT', 90),
+    ],
+
 ];

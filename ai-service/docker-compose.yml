@@ -1,0 +1,16 @@
+services:
+  ai-service:
+    build: .
+    container_name: bengali-cuisine-ai
+    env_file: .env
+    ports:
+      # Host 8001 -> container 8000. Laravel talks to http://localhost:8001
+      - "8001:8000"
+    volumes:
+      - chroma-data:/data/chroma
+      - hf-cache:/data/hf
+    restart: unless-stopped
+
+volumes:
+  chroma-data:
+  hf-cache:

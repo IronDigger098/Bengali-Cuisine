@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "key": "sub-yogurt",
+      "topic": "substitution",
+      "text": "Yogurt (doi / টক দই) substitute: sour cream, or whole milk with a squeeze of lemon left for 10 minutes. In marinades, buttermilk works. For richness in kalia or korma gravies, use a splash of milk plus a few drops of lemon added off the heat so it does not split."
+    },
+    {
+      "key": "sub-mustard-oil",
+      "topic": "substitution",
+      "text": "Mustard oil (shorsher tel / সরিষার তেল) substitute: any neutral oil (sunflower, vegetable) plus a pinch of ground mustard or kasundi for pungency. The sharp aroma is central to dishes like shorshe ilish; heat the substitute oil well before use. Ghee works for flavour but changes the character."
+    },
+    {
+      "key": "sub-ghee",
+      "topic": "substitution",
+      "text": "Ghee (ঘি) substitute: unsalted butter (watch it, it burns faster), or neutral oil with half a teaspoon of butter stirred in at the end for aroma. For finishing dal or khichuri, a little butter added off the heat is the closest match."
+    },
+    {
+      "key": "sub-onion",
+      "topic": "substitution",
+      "text": "Onion (peyaj / পেঁয়াজ) substitute: for niramish (no-onion-no-garlic) cooking, use a pinch of hing (asafoetida) bloomed in hot oil plus extra ginger. Leeks or shallots work where texture matters. For gravies, cabbage or bottle gourd paste can add body."
+    },
+    {
+      "key": "sub-garlic",
+      "topic": "substitution",
+      "text": "Garlic (roshun / রসুন) substitute: a small pinch of hing (asafoetida) fried briefly in oil gives a similar savoury depth — this is the traditional niramish approach. Extra ginger also compensates. Skip garlic entirely in dishes like shukto, which traditionally never use it."
+    },
+    {
+      "key": "sub-coriander",
+      "topic": "substitution",
+      "text": "Fresh coriander (dhone pata / ধনে পাতা) substitute: for garnish, chopped celery leaves or a little mint (different but fresh). For flavour in the gravy, a pinch of ground coriander seed. Many Bengali dishes are fine simply without the garnish."
+    },
+    {
+      "key": "sub-panch-phoron",
+      "topic": "substitution",
+      "text": "Panch phoron (পাঁচফোড়ন) is equal parts fenugreek (methi), nigella (kalo jeera), cumin (jeera), black mustard (shorshe), and fennel (mouri). Missing one seed? Use the other four — but keep nigella and fennel if possible, they define the aroma. Make your own mix rather than substituting a different spice blend."
+    },
+    {
+      "key": "sub-tomato",
+      "topic": "substitution",
+      "text": "Tomato substitute in Bengali gravies: tamarind pulp or a little yogurt for sourness, red bell pepper paste for body and colour. In fish jhol, a squeeze of lemon at the end can replace the tomato's brightness."
+    },
+    {
+      "key": "sub-green-chili",
+      "topic": "substitution",
+      "text": "Green chili (kacha lonka / কাঁচা লঙ্কা) substitute: a small amount of dried red chili or chili flakes (sharper heat), or black pepper for mild warmth. Add slit chilies early for aroma without much heat, or crushed for real heat."
+    },
+    {
+      "key": "sub-coconut",
+      "topic": "substitution",
+      "text": "Coconut (narkel / নারকেল) substitute: for grated coconut in dishes like chingri malai curry, use coconut milk to keep the sweetness, or a little cream plus a pinch of sugar. Poppy seed (posto) paste gives similar body with a different but traditional flavour."
+    },
+    {
+      "key": "fix-too-salty",
+      "topic": "mistake",
+      "text": "Curry too salty: add peeled potato chunks and simmer 10 minutes to absorb salt (remove before serving), or balance with a little sugar and a squeeze of lemon. For dal, add water plus a spoon of any thickener like mashed boiled potato. Adding unsalted boiled vegetables also dilutes saltiness."
+    },
+    {
+      "key": "fix-too-spicy",
+      "topic": "mistake",
+      "text": "Too spicy: stir in dairy — yogurt, milk, or a spoon of ghee — off the heat so it doesn't split. A pinch of sugar rounds the heat. For jhol, add more water and a boiled potato. Serving with plain rice, luchi, or a cooling raita also tames heat at the table."
+    },
+    {
+      "key": "fix-watery-curry",
+      "topic": "mistake",
+      "text": "Curry too watery (jhol too thin): simmer uncovered on medium heat to reduce — do not stir fish curries while reducing or the fish will break. Quick thickeners: mash one boiled potato from the curry into the gravy, or stir in a teaspoon of rice flour mixed in cold water. Avoid cornflour in traditional jhol; it dulls the flavour."
+    },
+    {
+      "key": "fix-burned-onions",
+      "topic": "mistake",
+      "text": "Burned onions while making the base (bhuna): if deeply blackened, discard and restart — burnt onion turns the whole gravy bitter, and no fix removes that. If only edges caught, immediately remove the pan from heat, take out the dark pieces, add a splash of water, and continue with slightly lower heat. Golden-brown, not dark brown, is the target for Bengali gravies."
+    },
+    {
+      "key": "fix-undercooked-rice",
+      "topic": "mistake",
+      "text": "Rice undercooked (chal shokto): sprinkle 2-3 tablespoons of hot water over the rice, cover tightly, and steam on the lowest heat for 5 minutes. Repeat once if needed. If the bottom is catching, place the pot on a flat tawa to diffuse heat. Do not stir vigorously — it makes the rice gummy."
+    },
+    {
+      "key": "fix-fish-breaking",
+      "topic": "mistake",
+      "text": "Fish breaking apart in curry: fry the pieces before adding to gravy — a light fry firms them up. Slide fish gently into the simmering jhol and never stir with a spoon afterwards; swirl the pan by its handles instead. Delicate fish like ilish can be added raw but must not be turned more than once."
+    },
+    {
+      "key": "fix-oil-too-hot",
+      "topic": "mistake",
+      "text": "Oil overheated or smoking: take the pan off the heat and let it cool 1-2 minutes before adding spices — whole spices burn in seconds in smoking oil and turn bitter. Mustard oil is traditionally heated until it just smokes and then cooled slightly; that mellows its raw sharpness. If spices already burned, start the phoron again with fresh oil."
+    },
+    {
+      "key": "fix-gravy-split",
+      "topic": "mistake",
+      "text": "Yogurt or milk split (curdled) in the gravy: whisk the yogurt with a spoon of the hot gravy first, then add it back off the heat, stirring constantly. If already split, blend a small portion of the gravy smooth and stir it back, or simmer gently — the taste is unaffected even if the texture is rustic."
+    },
+    {
+      "key": "fix-bitter-gravy",
+      "topic": "mistake",
+      "text": "Gravy turned bitter (usually from burnt spices or over-fried methi): a pinch of sugar and a splash of coconut milk or cream soften mild bitterness. If it's strong, the base is beyond rescue — restart the phoron. Note that shukto is meant to be gently bitter; that's the dish, not a mistake."
+    },
+    {
+      "key": "tip-phoron-order",
+      "topic": "technique",
+      "text": "Tempering (phoron) order matters: hot oil first, then whole spices for a few seconds until fragrant, then onions if used, then ginger-garlic paste, then ground spices with a splash of water so they fry without burning. Ground spices go in last because they burn fastest."
+    },
+    {
+      "key": "tip-rice-ratio",
+      "topic": "technique",
+      "text": "Plain rice ratio: 1 cup rice to 2 cups water absorption method, or boil in plenty of water and drain (bhaat) — the traditional Bengali way, which leaves grains separate. For gobindobhog rice use slightly less water; it is a small, soft grain."
+    },
+    {
+      "key": "tip-salt-scaling",
+      "topic": "technique",
+      "text": "Scaling salt and spices for more servings: salt scales linearly with quantity but taste as you go — start with three-quarters of the calculated amount and adjust. Whole spices and chili scale less than linearly: for double the quantity use about one and a half times the chili and whole spices, then correct at the end."
+    },
+    {
+      "key": "tip-kids-spice",
+      "topic": "safety",
+      "text": "Cooking for children: keep chili minimal — flavour Bengali dishes for kids with ginger, cumin, and a little garam masala instead of heat. Remove slit green chilies before serving. Watch for small fish bones in dishes like ilish; debone thoroughly or choose boneless fish for young children. Reduce whole spices that can be bitten into accidentally, like cardamom and cloves."
+    },
+    {
+      "key": "tip-mustard-caution",
+      "topic": "technique",
+      "text": "Mustard paste (shorshe bata) turns bitter if ground too long, ground hot, or boiled hard. Grind with a green chili and a pinch of salt, add to the gravy late, and simmer gently — never boil vigorously after adding mustard paste."
+    }
+  ]
+}
