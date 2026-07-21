@@ -93,62 +93,32 @@ See **[PROJECT-GUIDE.md](PROJECT-GUIDE.md)** for the full architecture write-up,
 
 ## 🗂 Data Model
 
-```mermaid
-erDiagram
-    USERS ||--o{ DISHES : "shares"
-    USERS ||--o{ REVIEWS : "writes"
-    USERS ||--o{ FAVORITES : "saves"
-    USERS ||--o{ CHAT_SESSIONS : "chats in"
-    DISHES ||--o{ REVIEWS : "receives"
-    DISHES ||--o{ FAVORITES : "is saved as"
-    DISHES ||--o{ CHAT_SESSIONS : "is discussed in"
-    CHAT_SESSIONS ||--o{ CHAT_MESSAGES : "contains"
-
-    USERS {
-        bigint id PK
-        string name
-        string username UK
-        string email UK
-        string role
-        string photo
-    }
-    DISHES {
-        bigint id PK
-        bigint user_id FK
-        string name
-        string slug UK
-        string category
-        text ingredients
-        text spices
-        longtext steps
-        string difficulty
-    }
-    REVIEWS {
-        bigint id PK
-        bigint user_id FK
-        bigint dish_id FK
-        tinyint rating
-        text body
-    }
-    FAVORITES {
-        bigint user_id FK
-        bigint dish_id FK
-    }
-    CHAT_SESSIONS {
-        bigint id PK
-        bigint user_id FK
-        bigint dish_id FK
-        json constraints
-        smallint current_step
-    }
-    CHAT_MESSAGES {
-        bigint id PK
-        bigint chat_session_id FK
-        string role
-        text content
-        json meta
-    }
 ```
+                    ┌─────────┐
+        ┌───────────│  USERS  │───────────┐
+        │           └────┬────┘           │
+        │ shares         │ writes         │ saves
+        ▼                ▼                ▼
+   ┌─────────┐      ┌─────────┐      ┌───────────┐
+   │ DISHES  │─────▶│ REVIEWS │      │ FAVORITES │
+   └────┬────┘      └─────────┘      └───────────┘
+        │  ▲ (dishes are also reviewed & favorited)
+        │ discussed in
+        ▼
+ ┌───────────────┐      ┌───────────────┐
+ │ CHAT_SESSIONS │─────▶│ CHAT_MESSAGES │
+ └───────────────┘      └───────────────┘
+   (per user + dish)      (user / assistant turns)
+```
+
+| Table | Key columns | Purpose |
+|---|---|---|
+| **users** | `id`, `name`, `username` (UK), `email` (UK), `role`, `photo` | Accounts & roles (user / admin) |
+| **dishes** | `id`, `user_id` (FK), `name`, `slug` (UK), `category`, `ingredients`, `spices`, `steps`, `difficulty` | Recipes |
+| **reviews** | `id`, `user_id` (FK), `dish_id` (FK), `rating`, `body` | Star ratings & comments |
+| **favorites** | `user_id` (FK), `dish_id` (FK) | Saved recipes (pivot) |
+| **chat_sessions** | `id`, `user_id` (FK), `dish_id` (FK), `constraints` (JSON), `current_step` | One AI conversation per user per recipe; remembers constraints & cooking-mode step |
+| **chat_messages** | `id`, `chat_session_id` (FK), `role`, `content`, `meta` (JSON) | Every user & assistant turn |
 
 ## 🚀 Getting Started
 
