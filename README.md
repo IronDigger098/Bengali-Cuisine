@@ -93,23 +93,7 @@ See **[PROJECT-GUIDE.md](PROJECT-GUIDE.md)** for the full architecture write-up,
 
 ## 🗂 Data Model
 
-```
-                    ┌─────────┐
-        ┌───────────│  USERS  │───────────┐
-        │           └────┬────┘           │
-        │ shares         │ writes         │ saves
-        ▼                ▼                ▼
-   ┌─────────┐      ┌─────────┐      ┌───────────┐
-   │ DISHES  │─────▶│ REVIEWS │      │ FAVORITES │
-   └────┬────┘      └─────────┘      └───────────┘
-        │  ▲ (dishes are also reviewed & favorited)
-        │ discussed in
-        ▼
- ┌───────────────┐      ┌───────────────┐
- │ CHAT_SESSIONS │─────▶│ CHAT_MESSAGES │
- └───────────────┘      └───────────────┘
-   (per user + dish)      (user / assistant turns)
-```
+![Data Model](docs/screenshots/er-diagram.png)
 
 | Table | Key columns | Purpose |
 |---|---|---|
